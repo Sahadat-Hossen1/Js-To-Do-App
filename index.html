@@ -3,13 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="./src/output.css" rel="stylesheet">
+    <!-- <link href="./src/output.css" rel="stylesheet"> -->
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
 
 
     <title>Js-To-Do-App</title>
 </head>
 <body>
-    <h1 class="text-4xl text-red-100  text-center ">hello</h1>
+<div class="w-full h-screen bg-gray-500  flex py-16  ">
+    <div class="bg-white  w-96 h-auto mx-auto rounded-4xl ">
+        <h1 class="text-center py-6  text-5xl font-bold ">To-Do-App</h1>
+        <h1 id="error"> </h1>
+        <form action="" class="w-88 h-12  border-2  border-amber-700 mx-auto rounded-4xl pl-2  flex justify-between">
+            <input type="text" placeholder="Enter your job" class="border-none focus:outline-0 " id="input">
+            
+            <button type="submit" class="bg-amber-700 w-full h-full rounded-full " id="submit"> Add Job</button>
+        </form>
+        <ul  id="contain-items" class="flex-col ">
+           
+        </ul>
+
+    </div>
+    
+
+</div>
+
+
+
     <!-- link with index.js file  -->
      <script src="./index.js"></script>
 </body>
