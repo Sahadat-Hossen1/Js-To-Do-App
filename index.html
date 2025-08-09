@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="New To-Do-App" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>To-Do-App</title>
+  </head>
+  <body>
+    <div class="w-96 bg-gray-400 px-8 py-8 mx-auto mt-10 rounded-4xl">
+      <h1 class="text-4xl py-4 text-center text-white">To-Do-App</h1>
+      <div>
+        <form action="" class="bg-white flex justify-between rounded-xl h-12">
+          <input
+            type="text"
+            class="focus:outline-none focus:border-none pl-3"
+            id="inputbox"
+          />
+          <button
+            class="hover:bg-amber-300 hover:text-gray-400 border px-2 rounded-xl"
+            id="submit"
+          >
+            Add New
+          </button>
+        </form>
+        <h1 class="text-red-300 text-center text-xl" id="error"></h1>
+      </div>
+      <div>
+        <h1>total: <span id="total"> 0</span></h1>
+        <h2>
+          complete:
+          <span id="complete">0</span>
+        </h2>
+      </div>
+      <ul id="container"></ul>
+    </div>
+    <script src="./index.js"></script>
+
+  </body>
+</html>
